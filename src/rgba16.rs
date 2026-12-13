@@ -177,7 +177,7 @@ impl Rgba16Image {
     /// Mutable counterpart to [`row`].
     ///
     /// Returns `None` if `y >= height`. Callers can overwrite a whole
-    /// scan line in one borrow without going through [`set_pixel`].
+    /// scan line in one borrow without going through `set_pixel`.
     ///
     /// [`row`]: Rgba16Image::row
     pub fn row_mut(&mut self, y: u32) -> Option<&mut [u16]> {

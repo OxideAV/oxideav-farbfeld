@@ -2,7 +2,7 @@
 //! whole-image buffer required.
 //!
 //! [`parse_farbfeld`](crate::parse_farbfeld) loads an entire farbfeld
-//! file into a [`FarbfeldImage`](crate::FarbfeldImage). That's the
+//! file into a [`FarbfeldImage`]. That's the
 //! shape framework callers (and small fixtures) want. For larger
 //! images the round-major layout makes a row-at-a-time API trivial,
 //! and avoids holding `width * height * 8` bytes of pixel buffer at
@@ -178,7 +178,7 @@ impl<R: Read> FarbfeldStreamReader<R> {
     /// contributes eight bytes (four 16-bit big-endian channels). The
     /// row is delivered verbatim — the on-disk byte order is preserved.
     ///
-    /// This is the symmetric counterpart to [`write_row_raw`] on the
+    /// This is the symmetric counterpart to `write_row_raw` on the
     /// writer side, and the pass-through-friendly counterpart to
     /// [`read_row`](Self::read_row). It exists for callers that don't
     /// need the native-endian sample shape and would otherwise have to
