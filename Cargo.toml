@@ -22,7 +22,7 @@ categories = ["multimedia::encoding", "multimedia::images"]
 # `parse_farbfeld` / `encode_farbfeld` / `encode_farbfeld_from_rgba16`
 # API plus crate-local `FarbfeldImage` / `FarbfeldError` types and never
 # references `oxideav-core`.
-oxideav-core = { version = "0.1", optional = true }
+oxideav-core = { version = "0.3", optional = true }
 
 [features]
 default = ["registry"]

@@ -51,7 +51,7 @@ default-features = true
 features = ["registry"]
 
 # `trait_roundtrip` constructs `oxideav_core` frame/packet types directly.
-# `oxideav-farbfeld` depends on `oxideav-core = "0.1"` from crates.io; the
+# `oxideav-farbfeld` depends on `oxideav-core = "0.3"` from crates.io; the
 # patch below redirects that to the in-tree core so the fuzz crate links a
 # single `oxideav-core` (otherwise the framework types the target builds
 # wouldn't match the ones the encoder/decoder traits expect).
@@ -66,7 +66,7 @@ path = "src/lib.rs"
 [workspace]
 members = ["."]
 
-# `oxideav-farbfeld`'s `oxideav-core = "0.1"` dep would otherwise resolve
+# `oxideav-farbfeld`'s `oxideav-core = "0.3"` dep would otherwise resolve
 # to a crates.io copy distinct from the in-tree `oxideav-core` the
 # `trait_roundtrip` target links directly, producing two incompatible
 # `Frame`/`Packet` types. Patch both to the same local crate.
